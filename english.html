@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kevin Torres | Portfolio</title>
+        
+        <!-- Geist font import -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <!-- Fondo de cuadrícula -->
+        <div class="backdrop"></div>
+
+        <!-- language switch button -->
+
+        <header>
+
+            <nav class="wrap">
+                <div class="brand">Keiv<span>.dev</span></div>
+                <div class="navlinks">
+                    <a href="#stack">Stack</a>
+                    <a href="#proyectos">Projects</a>
+                    <a href="#contacto">Contact</a>
+
+                </div>
+
+                <div>
+                    <button id="lng" onclick="location.href='index.html'">Spanish</button>
+                </div>
+
+            </nav>
+
+        </header>
+
+
+
+        <main>
+
+            <!-- Intro -->
+
+            <section id="intro">
+
+                <div class="intro-cont">
+                    
+                    <div class="intro-text">
+                        <div class="intro-titulo">
+                            <h2>Kevin Torres</h2>
+                            <h1>Backend developer</h1>  
+                            <h5>Available for work</h5>                      
+                        </div>
+
+                        <p class="intro-desc">
+
+                            I specialize in backend development and automation, 
+                            building solutions that are efficient, clear, and easy to scale.
+                            <br>
+                            I bring strong analytical skills and attention to detail, 
+                            with a constant drive to keep learning and exploring new technologies
+                            to turn ideas into real-world projects.
+
+                        </p>
+                        
+                    </div>
+
+                    <img id="intro-img" src="imagenes/yo.png" alt="Kevin iamge" oncontextmenu="return false; " draggable="false">
+
+                </div>
+
+                    
+
+                 <!-- Social links -->
+
+                <div class="intro-cta">
+                    
+                        <a href="https://www.linkedin.com/in/kevin-torres-dev/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="pill">
+                            LinkedIn
+                        </a>
+
+                        <a href="https://github.com/Keiv-sn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="pill">
+                            GitHub
+                        </a>
+
+                        <a href="jkeiv.dev@gmail.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="pill">
+                            jkeiv.dev@gmail.com
+                        </a>
+                    
+                </div>
+
+            </section>
+
+                <!-- Tech stack -->
+
+                <section id="stack">
+                    <h2 class="titulo-seccion">Tech Stack</h2>
+                    
+                    <div class="stack-grid">
+
+                        <div class="stack-card">
+                            <span class="tech-name">Python</span>
+                            <img src="imagenes/icon python.png" alt="icono">                      
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">FastAPI</span>
+                            <img src="imagenes/icon fastApi.png" alt="icono">
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">MySQL / SQLite</span>
+                            <img src="imagenes/icon sql.png" alt="icono">
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">Git</span>
+                            <img src="imagenes/icon git.png" alt="icono">
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">GitHub</span>
+                            <img src="imagenes/icon github.png" alt="icono">
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">Docker</span>
+                            <img src="imagenes/icon docker.png" alt="icono">
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">HTML</span>
+                            <img src="imagenes/icon html.png" alt="icono">                           
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">Css</span>
+                            <img src="imagenes/icon css.png" alt="icono">
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">Streamlit</span>
+                            <img src="imagenes/icon streamlit.png" alt="icono">
+                        </div>
+
+                        <div class="stack-card">
+                            <span class="tech-name">Flet</span>
+                            <img src="imagenes/icon flet.png" alt="icono">
+                        </div>                        
+
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- Projects -->
+
+                <section id="proyectos">
+                    <h2 class="titulo-seccion">Featured Projects</h2>
+                    
+                    <div class="proj-grid">
+                        <div class="proj-card">
+
+                            <div class="proj-media">
+                                <img src="imagenes/Gestor finanzas.png" alt="Preview del proyecto">
+                            </div>
+                        
+                        
+                            <div class="proj-body">
+                                <div class="proj-top">
+                                    <div class="proj-name">Personal Finance Manager</div>
+                                    <div class="proj-estado">Completed</div>
+                                </div>
+
+                                <div class="proj-desc">
+                                    Desktop app for personal finance management built with Python and Flet. 
+                                    Lets users track income and expenses, visualize budgets, set savings goals, and 
+                                    generate exportable reports.
+                                </div>
+
+                                <div class="proj-stack">
+                                    <span class="tech">Python</span>
+                                    <span class="tech">SQLite</span>
+                                    <span class="tech">Flet</span>
+                                </div>
+
+                                <div class="proj-link">
+                                    <a href="https://github.com/Keiv-sn/gestor-finanzas" target="_blank"> Code-> </a>
+                                    <a href="#" class="preview-btn" data-video="videos/finanzas.mp4">Preview -></a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="proj-card">
+
+                            <div class="proj-media">
+                                <img src="imagenes/Tracker + bot.png" alt="Preview del proyecto">
+                            </div>
+                        
+                        
+                            <div class="proj-body">
+                                <div class="proj-top">
+                                    <div class="proj-name">Amazon tracker + Bot</div>
+                                    <div class="proj-estado">Completed</div>
+                                </div>
+
+                                <div class="proj-desc">
+                                    Web app for searching and analyzing Amazon product prices across multiple countries, 
+                                    with result visualization and automated Telegram alerts 
+                                    when a product hits its target price. 
+                                </div>
+
+                                <div class="proj-stack">
+                                    <span class="tech">Python</span>
+                                    <span class="tech">Streamlit</span>
+                                    <span class="tech">Pandas</span>
+                                </div>
+
+                                <div class="proj-link">
+                                    <a href="https://github.com/Keiv-sn/amazon-price-tracker-monitor" target="_blank"> Code-> </a>
+                                    <a href="#" class="preview-btn" data-video="videos/tracker.mp4">Preview -></a>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="proj-card">
+
+                            <div class="proj-media">
+                                <img src="imagenes/reader.png" alt="Preview del proyecto">
+                            </div>
+                        
+                        
+                            <div class="proj-body">
+                                <div class="proj-top">
+                                    <div class="proj-name">AI Terms &amp Conditions Analyzer</div>
+                                    <div class="proj-estado">Completed</div>
+                                </div>
+
+                                <div class="proj-desc">
+                                    Web app for analyzing terms and conditions using artificial intelligence. 
+                                    Users can paste text directly or upload PDF, DOCX, and TXT documents, generate an analysis 
+                                    powered by Groq, and download the result as a PDF.
+                                </div>
+
+                                <div class="proj-stack">
+                                    <span class="tech">Python</span>
+                                    <span class="tech">Streamlit</span>
+                                    <span class="tech">Groq API</span>
+                                </div>
+
+                                <div class="proj-link">
+                                    <a href="https://github.com/Keiv-sn/terms_and_conditions_reader" target="_blank"> Code-> </a>
+                                    <a href="#" class="preview-btn" data-video="videos/reader.mp4">Preview -></a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                <!-- Personal skills -->
+
+                <section id="habilidades">
+
+                    <h2 class="titulo-seccion">About Me</h2>
+
+                    <p class="seccion-desc">
+                    Autonomy and continuous learning are a core part of how I work. 
+                    When I run into something I don't know, I'm ready to research it, learn it, and 
+                    put it into practice on my own. I also know how to adapt when an approach isn't working, 
+                    reassessing and looking for better alternatives.
+                    </p>
+
+                    <p class="seccion-desc">
+                    Throughout my life I've consistently worked with people and teams, developing clear 
+                    communication and a strong ability to collaborate with people from different backgrounds and skill sets. 
+                    I value teamwork as a way to bring together different ideas and perspectives, and I enjoy solving problems creatively. 
+                    Every project is a chance to build something real, and to keep growing as a developer.
+                    </p>
+
+                </section>
+
+
+
+                <section id="contacto">
+
+                    <h2>contact</h2>
+                        <div class="contac-grid">
+
+
+                            <div id="contacto-img">
+                                <img src="imagenes/yo2.png" alt="imagen keiv" oncontextmenu="return false;" draggable="false">
+                            </div>
+
+                            <div id="contacto-body">
+
+                                <span>
+                                    For inquiries or proposals related to my work,
+                                    feel free to get in touch.
+                                </span>
+
+
+                                <address>
+                                    jkeiv.dev@gmail.com
+                                </address>
+
+                                <div id="contacto-cta">
+
+                                    <a href="https://www.linkedin.com/in/kevin-torres-dev/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="pill">
+                                        LinkedIn
+                                    </a>
+
+                                    <a href="https://github.com/Keiv-sn"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="pill">
+                                        GitHub
+                                    </a>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                </section>
+
+                    <!-- Video modal -->
+                <div class="video-modal" id="videoModal">
+                    <div class="video-container">
+                        <button class="close-video" id="closeVideo">×</button>
+
+                        <video id="projectVideo" controls>
+                            <source src="videos/finanzas.mp4" type="video/mp4">
+                            Your browser does not support video playback.
+                        </video>
+                    </div>
+                </div>
+
+                <script src="script.js"></script>
+
+        </main>
+
+        <footer>© 2026 Kevin Torres · keiv.dev</footer>
+        
+    </body>
+
+
+    
+
+</html>

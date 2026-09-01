@@ -1,0 +1,473 @@
+:root {
+  /* --- Tu Paleta Exacta --- */
+  --bg-main:       #121212;
+  --bg-surface:    #171717;
+  --border:        #2b2b2f;
+  --text-main:     #ffffff;
+  --text-muted:    #a3a2a8;
+  --accent:        #E34D0A;
+  --accent2:       #E34D0A59;
+
+  /* --- Escala Tipográfica (Major Third) --- */
+  --font-xs:       12px;
+  --font-s:        14px;
+  --font-base:     16px;
+  --font-m:        20px;
+  --font-l:        25px;
+  --font-h2:       31px;
+  --font-h1:       48px;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Geist, sans-serif
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    scroll-margin-top: 70px;
+}
+
+header .wrap, main{
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.brand span{
+    color: var(--accent)
+}
+
+section {
+    padding: 60px 0;
+}
+
+
+.backdrop {
+    position: fixed;
+    inset: 0; /* Ocupa el 100% del alto y ancho de la pantalla */
+    z-index: -1; /* Se coloca detrás de todo el contenido */
+    pointer-events: none; /* Permite hacer clic a través de él sin bloquear nada */
+
+    /* Dibuja las líneas horizontales y verticales */
+    background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+
+    /* Define el tamaño de cada cuadrado de la malla (40px x 40px) */
+    background-size: 40px 40px;
+
+    /* MÁSCARA PARA DESVANECER LA MALLA */
+    mask-image: radial-gradient(ellipse 60% 90% at 50% 0%, #000 70%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 60% 90% at 50% 0%, #000 70%, transparent 100%);
+}
+
+
+
+/* --- Navegación Superior --- */
+
+header{
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #121212D9;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+}
+
+nav.wrap{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+}
+
+.navlinks{
+    text-decoration: none;
+    font-size: var(--font-base);
+    font-weight: 500;
+    display: flex;
+    gap: 24px;
+    transition: color 0.2s ease;
+}
+
+.navlinks a{
+    color:var(--text-main);
+    text-decoration: none;
+    font-size: var(--font-base);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navlinks a:hover {
+    color: var(--accent);
+}
+
+#lng{
+    background-color: var(--accent);
+    color: var(--bg-main);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0px 12px;
+    font-size: var(--font-s);
+    display: flex;
+    justify-content: space-between;
+    transition: border-color 0.2s ease;
+    cursor: pointer;
+
+}
+
+#lng:hover {
+    border-color: var(--accent2);
+}
+
+
+
+
+/* --- Botones de Redes Sociales (Pills) --- */
+
+.intro-cta{
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.pill{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: var(--font-xs);
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: 24px;
+    border: 1px solid var(--accent2);
+    background-color: var(--bg-surface);
+    color: white;
+    text-decoration: none;
+    transition: all 0.2s ease;    
+}
+
+.pill:hover{
+    border-color: #E34D0A;
+    background-color: #E34D0A1F;
+    transform: translateY(-2px);
+}
+
+
+
+body{
+    background-color: #121212;
+    color: white;
+    font-family: Geist, sans-serif;
+}
+
+
+
+
+/* --- Intro --- */
+
+.intro-cont{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 40px;
+    align-items: start;
+}
+
+.intro-titulo h1{
+    color: var(--text-main);
+    font-size: var(--font-h1);
+    line-height: 1.1;
+}
+
+.intro-titulo h2{
+    color:#E34D0A;
+    font-size: var(--font-m);
+    margin-bottom: 8px;
+}
+
+#intro-img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 1px solid #E34D0A59;
+    padding: 10px;
+    background-color: #171717;
+}
+
+.intro-desc{
+    margin-bottom: 24px;
+    max-width: 460px;
+    color: var(--text-muted);
+    font-size: var(--font-base);
+    line-height: 1.6;    
+}
+
+
+h5{
+    margin-bottom: 16px;
+    color: var(--text-muted)
+}
+
+
+p{
+    color: var(--text-muted)
+}
+
+
+
+
+/* --- Stack --- */
+
+
+
+h2.titulo-seccion{
+    margin-bottom: 16px;
+    font-size: var(--font-h2);
+}
+
+
+.stack-grid{
+    max-width: 880px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+}
+
+.stack-card{
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0px 12px;
+    font-size: var(--font-s);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-main);
+}
+
+.stack-card img{
+    width: 48px;
+    height: 48px;
+    object-fit: contain; /* Asegura que la imagen no se deforme */
+    flex-shrink: 0;      /* Evita que se encoja si el nombre de la tecnología es muy largo */
+}
+
+.stack-card:hover{
+    border-color: var(--accent);
+}
+
+
+
+
+/* --- Proyectos --- */
+
+.proj-grid{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.proj-card{
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    transition: border-color 0.2s ease;
+}
+
+.proj-card:hover {
+    border-color: var(--accent);
+}
+
+.proj-media{
+    width: 280px;     
+    height: 180px;     
+    flex-shrink: 0;    /* Evita que se aplaste si el texto es muy largo */
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.proj-media img {
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-main);
+    object-fit: contain;
+}
+
+.proj-body{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.proj-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    margin-right: 6px;
+}
+
+.proj-name{
+    color: var(--accent);
+    font-size: var(--font-m);
+}
+
+.proj-desc{
+    color: var(--text-muted);
+}
+
+.proj-stack{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: var(--font-xs);
+}
+
+.tech{
+    color: var(--text-main);
+    background: var(--accent2);
+    border: 1px solid var(--accent2);
+    padding: 2px 6px;
+    border-radius: 8px;
+    
+}
+
+.proj-link{
+    margin-top: 9px;
+    display: flex;
+    gap: 16px;
+}
+
+.proj-link a{
+    font-size: var(--font-xs);
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border);
+}
+
+.proj-link a:hover{
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+
+
+
+/*-- Habilidades intrapersonales */
+
+#habilidades{
+    padding: 80px 0;
+}
+
+.seccion-desc{
+    color: var(--text-muted);
+    font-size: var(--font-base);
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+
+
+/* --- Contacto --- */
+
+.contac-grid{
+    background: var(--bg-main);
+    padding: 24px;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+#contacto-img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 16px;
+    padding: 10px;
+    background-color: var(--bg-main);
+
+}
+
+#contacto-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#contacto-body{
+    color: var(--text-muted);
+    font-size: var(--font-s);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+address{
+    color: var(--accent);
+}
+
+
+
+
+footer{
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+
+
+/* --- Video Modal --- */
+
+.video-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.video-modal.active {
+    display: flex;
+}
+
+.video-container {
+    position: relative;
+    width: min(900px, 90%);
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+}
+
+.close-video {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
