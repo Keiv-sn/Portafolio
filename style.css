@@ -41,9 +41,16 @@ header .wrap, main{
     padding: 0 24px;
 }
 
-.brand span{
-    color: var(--accent)
+.brand,.brand:visited {
+    color: var(--text-main); /* O el color principal que usas para el texto (ej. #ffffff) */
+    text-decoration: none;   /* Elimina el subrayado del enlace */
+    cursor: pointer;
 }
+
+.brand span{
+    color: var(--accent);
+}
+
 
 section {
     padding: 60px 0;
